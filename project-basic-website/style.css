@@ -1,0 +1,102 @@
+*{
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+#name{
+    color:white;
+    list-style-type:square;
+    float:left;
+    padding:20px 30px;
+    padding-left:1px;
+    font-size: 20px;;
+}
+.nav-list{
+    overflow: hidden;
+    background-color: #333333;
+    margin:0;
+    list-style-type:none;
+}
+.nav-list li{
+    float:right;
+}
+.nav-list li a{
+    color:white;
+    display:inline-block;
+    padding:20px 20px;
+    text-align: center;
+    text-decoration:none;
+}
+.nav-list li a:hover{
+    background-color:#111111;
+}
+.front-page{
+    text-align:center;
+    padding:50px 50px;
+    width:93.15%;
+    position:static;
+    border:2px solid #908e8e;
+}
+.front-page h1{
+    font-size:60px;
+    color:#211f1f;
+}
+.front-page p{
+    color:#545454;
+}
+.content{
+    border: 2px solid #908e8e;
+    width:99.8%;
+    height:250px;
+}
+.skill{
+    border:2px solid #908e8e ;
+    width:32%;
+    height:200px;
+    display:inline-block;
+    position:relative;
+    margin-left:15px;
+}
+.skill h2{
+    text-align:center;
+}
+.education{
+    border:2px solid #908e8e;
+    width:32%;
+    height:200px;
+    display:inline-block;
+    position:relative;
+    top:19px;
+    margin-left:6px;
+    margin-right:6px;
+}
+.education h2{
+    text-align:center;
+}
+.hobby{
+    border:2px solid #908e8e ;
+    width:32%;
+    height:200px;
+    display:inline-block;
+    position:relative;
+    margin-right:15px;
+}
+.hobby h2{
+    text-align:center;
+}
+#contact{
+    border:2px solid #908e8e;
+}
+#contact h2{
+    text-align:center;
+}
+#contact a{
+    text-decoration:none;
+}
+footer{
+    background-color: #333333;
+    color:white;
+    height:60px;
+    width:100%;
+    margin:0;
+    padding:0;
+    text-align:center;
+}
